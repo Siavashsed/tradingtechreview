@@ -706,5 +706,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "FTX Collapsed in 9 Days. Your Trading Stack Should Have Seen It Coming",
+    "slug": "ftx-collapse-2022-algo-trading-lessons",
+    "meta_description": "The November 2022 FTX collapse was a systems failure for algo traders. Here's what it meant for exchange APIs, custody, and risk code.",
+    "date": "September 08, 2022",
+    "date_iso": "2022-09-08",
+    "author": "Idris Bello",
+    "image": "https://images.pexels.com/photos/36598869/pexels-photo-36598869.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "coindesk.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
