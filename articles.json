@@ -724,5 +724,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Pine Script Wins the First Month, Python Wins the Next Five Years",
+    "slug": "pine-script-python-first-language",
+    "meta_description": "Pine Script vs Python for traders: which to learn first, where each one breaks, and the point where switching stops being optional.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Alex Turner",
+    "image": "https://images.pexels.com/photos/31738798/pexels-photo-31738798.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "tradingview.com",
+      "stackoverflow.co",
+      "ssrn.com"
+    ],
+    "posted_iso": "2026-12-03",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
