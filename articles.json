@@ -742,5 +742,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A Real-Time Crypto Screener Lives or Dies on Reconnect Logic",
+    "slug": "realtime-crypto-screener-websocket-reconnects",
+    "meta_description": "Building a real-time crypto screener with WebSockets is easy for an afternoon. Keeping it honest for a month is the hard part. Here's what breaks.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Alex Turner",
+    "image": "https://images.pexels.com/photos/5831343/pexels-photo-5831343.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "developers.binance.com",
+      "datatracker.ietf.org",
+      "developer.mozilla.org"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
