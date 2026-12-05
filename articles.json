@@ -760,5 +760,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Backtest Lied to You, and the Fills Prove It",
+    "slug": "backtest-vs-live-trading-gap",
+    "meta_description": "Backtest vs live trading results differ because of fills, costs and overfitting. Here's what I measured running bots with real money.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Alex Turner",
+    "image": "https://images.pexels.com/photos/14751274/pexels-photo-14751274.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ams.org",
+      "onlinelibrary.wiley.com"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
