@@ -777,5 +777,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Trading Desks Kill Most Tools in Week One. Here's How",
+    "slug": "how-trading-desks-evaluate-new-tools",
+    "meta_description": "How professional trading desks evaluate new tools: the kill-fast checklist, the failure tests vendors dodge, and what a solo trader can copy today.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Alex Turner",
+    "image": "https://images.pexels.com/photos/7567227/pexels-photo-7567227.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sec.gov",
+      "ams.org",
+      "papers.ssrn.com"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
