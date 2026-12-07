@@ -795,5 +795,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Three Open-Source Trading Bots I'd Trust With Real Money",
+    "slug": "open-source-trading-bots-i-trust",
+    "meta_description": "Freqtrade, Hummingbot and Jesse are the open-source trading bots worth using. Here's what broke when I ran them live, and what to check first.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/7988087/pexels-photo-7988087.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "github.com",
+      "freqtrade.io",
+      "ams.org",
+      "haas.berkeley.edu"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
