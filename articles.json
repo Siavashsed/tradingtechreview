@@ -814,5 +814,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Cloud vs Local Execution: Why My Laptop Lost Me $310",
+    "slug": "cloud-vs-local-execution-algo-strategies",
+    "meta_description": "Cloud vs local execution for algorithmic strategies: where a VPS wins, where your own machine still makes sense, and the failure modes nobody mentions.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Idris Bello",
+    "image": "https://images.pexels.com/photos/17489163/pexels-photo-17489163.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "aws.amazon.com",
+      "sec.gov"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
