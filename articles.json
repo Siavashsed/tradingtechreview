@@ -831,5 +831,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Paper Trading Lies to You, So Test It Like a Skeptic",
+    "slug": "paper-trading-before-real-capital",
+    "meta_description": "Paper trade for 60 trading days, but treat simulated fills as fiction. Here's how to test your simulator before risking real capital.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Idris Bello",
+    "image": "https://images.pexels.com/photos/7691770/pexels-photo-7691770.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ssrn.com",
+      "alpaca.markets",
+      "finra.org"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Schwab Killed the $4.95 Trade in 2019. Algo Traders Should Worry",
+    "slug": "schwab-zero-commission-2019-algo-traders",
+    "meta_description": "Schwab's October 2019 zero-commission move shook brokers, but for algo traders the real cost just moved to execution quality. Here's what it changed.",
+    "date": "March 12, 2019",
+    "date_iso": "2019-03-12",
+    "author": "Alex Turner",
+    "image": "https://images.pexels.com/photos/4960341/pexels-photo-4960341.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "sec.gov",
+      "pressroom.aboutschwab.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
