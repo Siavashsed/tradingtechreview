@@ -903,5 +903,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Trading Journal Needs One SQLite File, Not a Database Server",
+    "slug": "trading-journal-dashboard-python-sqlite",
+    "meta_description": "Build a trading journal dashboard with Python and SQLite in an afternoon. Schema, metrics worth tracking, and the traps that wreck most DIY journals.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Bryce Donlan",
+    "image": "https://images.pexels.com/photos/7108946/pexels-photo-7108946.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sqlite.org",
+      "ssrn.com"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
