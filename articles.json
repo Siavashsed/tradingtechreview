@@ -886,5 +886,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Free Market Data Is Cheap Until It Corrupts Your Backtest",
+    "slug": "free-vs-paid-market-data-algo-traders",
+    "meta_description": "Choosing a market data provider? A developer's view on where free feeds fail algo traders, what paid data fixes, and how to test before you buy.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Bryce Donlan",
+    "image": "https://images.pexels.com/photos/5473310/pexels-photo-5473310.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "academic.oup.com",
+      "sec.gov"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
