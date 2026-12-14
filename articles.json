@@ -920,5 +920,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Trading Bot Is Down Right Now And Nobody Told You",
+    "slug": "alerts-monitoring-automated-trading-system",
+    "meta_description": "Setting up alerts and monitoring for an automated trading system: heartbeats, state checks and loss limits that reach your phone before the damage does.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Idris Bello",
+    "image": "https://images.pexels.com/photos/5380666/pexels-photo-5380666.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "healthchecks.io",
+      "sre.google",
+      "sec.gov",
+      "core.telegram.org",
+      "prometheus.io"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
