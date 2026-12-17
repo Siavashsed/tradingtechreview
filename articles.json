@@ -957,5 +957,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Backtest Ignores Slippage, and It's Costing You Real Money",
+    "slug": "measuring-slippage-and-latency-trading-stack",
+    "meta_description": "How to measure slippage and latency in your trading stack, with timestamps, arrival prices and percentile math you can add to your logs tonight.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Alex Turner",
+    "image": "https://images.pexels.com/photos/30576172/pexels-photo-30576172.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jpm.pm-research.com",
+      "academic.oup.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Robinhood Blocked the Buy Button and Exposed Retail Trading's Plumbing",
+    "slug": "robinhood-gamestop-buy-restriction-plumbing",
+    "meta_description": "On January 28, 2021 Robinhood restricted GameStop buys. A developer's look at the clearing math, the broker tech that failed, and what it changes.",
+    "date": "January 01, 2021",
+    "date_iso": "2021-01-01",
+    "author": "Sam Nakamura",
+    "image": "https://images.pexels.com/photos/8353773/pexels-photo-8353773.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "finra.org",
+      "reuters.com",
+      "sec.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
