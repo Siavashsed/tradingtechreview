@@ -993,5 +993,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Walk-Forward Optimization Won't Save a Strategy You Tested 300 Times",
+    "slug": "walk-forward-optimization-overfitting-tools",
+    "meta_description": "Walk-forward optimization only avoids overfitting if you count your trials. Tools, techniques and mistakes from a full-time algo trader.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "Alex Turner",
+    "image": "https://images.pexels.com/photos/39135247/pexels-photo-39135247.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ams.org",
+      "oup.com",
+      "scikit-learn.org"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
