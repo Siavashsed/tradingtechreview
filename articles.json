@@ -1011,5 +1011,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Trading Bot Will Get the Same Alert Twice. Plan.",
+    "slug": "tradingview-webhooks-to-exchange-orders",
+    "meta_description": "Automate TradingView alerts to exchange orders with webhooks without double fills, leaked keys or silent timeouts. A developer's build notes.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Sam Nakamura",
+    "image": "https://images.pexels.com/photos/34258667/pexels-photo-34258667.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "tradingview.com",
+      "developers.binance.com",
+      "docs.ccxt.com",
+      "sec.gov"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
