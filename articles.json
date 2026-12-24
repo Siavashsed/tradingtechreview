@@ -1030,5 +1030,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Kelly Said Bet 312%. Your Position Sizer Needs a Veto",
+    "slug": "position-sizing-python-kelly-volatility",
+    "meta_description": "Position sizing algorithms in Python: fixed fractional, Kelly and volatility targeting, with code, failure cases and the rule I'd ship.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Sam Nakamura",
+    "image": "https://images.pexels.com/photos/39494584/pexels-photo-39494584.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "princeton.edu",
+      "papers.ssrn.com",
+      "nber.org",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "FTX's API Worked Fine Until $14.6 Billion of Doubt Arrived",
+    "slug": "ftx-collapse-2022-api-trader-lessons",
+    "meta_description": "FTX collapsed in November 2022 while its API looked healthy. What bot traders and developers should change about exchange risk now.",
+    "date": "September 28, 2022",
+    "date_iso": "2022-09-28",
+    "author": "Idris Bello",
+    "image": "https://images.pexels.com/photos/5831253/pexels-photo-5831253.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "coindesk.com",
+      "restructuring.ra.kroll.com",
+      "github.com"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
