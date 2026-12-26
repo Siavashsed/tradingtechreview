@@ -1068,5 +1068,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Backtest Can't Catch the Bug That Empties Your Account",
+    "slug": "unit-testing-trading-strategy",
+    "meta_description": "Unit testing a trading strategy catches sizing, lookahead and order bugs before they cost real money. Here's what to test first.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/25589797/pexels-photo-25589797.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sec.gov",
+      "ams.org",
+      "hypothesis.readthedocs.io",
+      "freqtrade.io"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
