@@ -1087,5 +1087,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The Best Python Backtesting Library Is Two Libraries",
+    "slug": "python-backtesting-libraries-two-engine-setup",
+    "meta_description": "The best Python libraries for backtesting, ranked by a developer: vectorbt to screen, NautilusTrader to verify, and why I'd skip Backtrader now.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Idris Bello",
+    "image": "https://images.pexels.com/photos/39638970/pexels-photo-39638970.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "github.com",
+      "ams.org",
+      "pypi.org",
+      "nautilustrader.io",
+      "papers.ssrn.com"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
