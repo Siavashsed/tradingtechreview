@@ -1107,5 +1107,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Binance Bot Got Banned at 75 Calls. Here's Why.",
+    "slug": "binance-api-request-weight-budget",
+    "meta_description": "Connect to Binance API without getting rate-limited: stream market data, track request weight, and stop retrying the moment you see a 429.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Alex Turner",
+    "image": "https://images.pexels.com/photos/41389959/pexels-photo-41389959.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "developers.binance.com",
+      "rfc-editor.org",
+      "aws.amazon.com"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
