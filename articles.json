@@ -1125,5 +1125,26 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Learn Pine Script First, but Don't Trust Your First Backtest",
+    "slug": "pine-script-or-python-first",
+    "meta_description": "TradingView Pine Script vs Python: start with Pine to test ideas fast, then move to Python when data, portfolios or execution demand it.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Alex Turner",
+    "image": "https://images.pexels.com/photos/6804080/pexels-photo-6804080.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "tradingview.com",
+      "survey.stackoverflow.co",
+      "pandas.pydata.org",
+      "vectorbt.dev",
+      "docs.alpaca.markets",
+      "papers.ssrn.com"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
