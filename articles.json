@@ -1146,5 +1146,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Crypto Screener Is Lying If One Socket Goes Quiet",
+    "slug": "crypto-screener-websocket-stale-data",
+    "meta_description": "Build a real-time crypto screener with WebSockets that flags stale data, survives disconnects and ranks symbols without choking.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Sam Nakamura",
+    "image": "https://images.pexels.com/photos/5831263/pexels-photo-5831263.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "developers.binance.com",
+      "rfc-editor.org",
+      "developer.mozilla.org",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
