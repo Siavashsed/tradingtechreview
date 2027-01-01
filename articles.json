@@ -1165,5 +1165,45 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Backtest Filled Orders the Market Never Would Have",
+    "slug": "backtest-vs-live-trading-gap-2",
+    "meta_description": "Backtest vs live trading results differ because of fills, costs, bad data and overfitting. Here's how to measure the gap before it costs you.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Sam Nakamura",
+    "image": "https://images.pexels.com/photos/39431046/pexels-photo-39431046.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "docs.alpaca.markets",
+      "ams.org",
+      "papers.ssrn.com",
+      "onlinelibrary.wiley.com"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Oil Hit Minus $37.63, and Trading Software Wasn't Ready",
+    "slug": "negative-oil-prices-broke-trading-software",
+    "meta_description": "Negative oil prices broke trading software on April 20, 2020. What failed at Interactive Brokers, and what developers should fix now.",
+    "date": "January 25, 2020",
+    "date_iso": "2020-01-25",
+    "author": "Idris Bello",
+    "image": "https://images.pexels.com/photos/2391/dirty-industry-stack-factory.jpg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "eia.gov",
+      "cmegroup.com",
+      "bloomberg.com",
+      "interactivebrokers.com",
+      "cftc.gov"
+    ],
+    "posted_iso": "2027-01-01",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
